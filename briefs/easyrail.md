@@ -8,6 +8,16 @@ Fisherman's Wharf V26). No login. Four tabs at the top: Needs → Route overview
 A globe button switches language (中文 / English / 日本語 / 한국어 / Indonesia); a gear button opens
 Settings (text size, light/dark theme, in-station Bluetooth hints, version).
 
+Known by design, do not report as bugs:
+- Operator phone numbers live inside every Guide step card (the phone line under the step), not on
+  the Transfers tab. The Transfers tab is a path summary only.
+- Station names are shown as they appear on the signs (Chinese characters), with a translated name
+  where one exists. Illustrations and photos are in Chinese because they are the station's own signage.
+- On the Guide tab the four top tabs are collapsed into one icon button next to the globe.
+- Settings labels are bilingual on purpose (for people who have not switched language yet).
+- The "Main stops" count in Route overview counts the stations where you board, change or leave,
+  not every station passed.
+
 Only this demo corridor is covered. Other stations are out of scope: do not report that as a bug.
 Elevator outage is a simulated scenario (a switch on the Needs screen), not live data.
 Live train arrivals are real where shown; "updating" is the expected text when the source has no data.
